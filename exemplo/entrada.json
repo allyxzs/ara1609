@@ -1,0 +1,8 @@
+{
+  "current_a": 5,
+  "distance_m": 0.05,
+  "turns": 200,
+  "length_m": 0.2,
+  "charge_c": 0.001,
+  "velocity_ms": 100
+}
